@@ -1,6 +1,8 @@
 # TCI Protocol — Overview & Implementation Comparison
 
 **TCI** (Transceiver Control Interface) is a WebSocket-based protocol created by [Expert Electronics](https://eesdr.com/) for their ExpertSDR2/3 software. It has been adopted by several open-source SDR applications, each with their own extensions or deviations from the reference implementation.
+This isnt the total picture or the hole truth about all and i quess not all facts are correct.
+But it gave me a inside view in how its used.
 
 > **Goal of this repository:** Document the TCI protocol and highlight the differences between known implementations, so client developers know what to expect when connecting to various servers.
 
